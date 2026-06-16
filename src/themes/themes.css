@@ -1,0 +1,31 @@
+/* ============================================================
+   Cosmos-Pursuit Theme System
+   CSS custom properties applied to [data-theme="<name>"] on <html>.
+   All component colors MUST reference these variables only.
+   ============================================================ */
+
+/* ── Dark theme – deep space / electric indigo ──────────────── */
+[data-theme="dark"] {
+  --bg-primary: #0f0f1a;
+  --bg-secondary: #1a1a2e;
+  --bg-card: #16213e;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --border: #2d3748;
+  --sidebar-bg: #0d0d1a;
+}
+
+/* ── Light theme – clean bright ─────────────────────────────── */
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #eef2ff;
+  --bg-card: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
+  --border: #e2e8f0;
+  --sidebar-bg: #f1f5f9;
+}

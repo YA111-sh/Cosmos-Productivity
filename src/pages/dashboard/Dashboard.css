@@ -1,0 +1,162 @@
+/* ── Dashboard.css ───────────────────────────────────────────── */
+
+.dashboard {
+  position: relative;
+  min-height: 100%;
+  padding: 1.5rem;
+  overflow: hidden;
+}
+
+.dashboard__content {
+  position: relative;
+  z-index: 10;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Greeting section */
+.dashboard__greeting {
+  margin-bottom: 1.75rem;
+}
+
+.dashboard__greeting-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.dashboard__greeting-sub {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Section heading */
+.dashboard__section-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  margin-bottom: 0.875rem;
+}
+
+/* Card grid */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.8rem;
+}
+
+/* 3 columns on large screens (sidebar open or closed) */
+@media (max-width: 1200px) {
+  .feature-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 2 columns on medium screens */
+@media (max-width: 768px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 1 column on small screens */
+@media (max-width: 480px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Feature card */
+.feature-card {
+  position: relative;
+  border-radius: 1rem;
+  padding: 1rem 1.125rem;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
+}
+
+/* Decorative circles */
+.feature-card__circle-1 {
+  position: absolute;
+  right: -1.25rem;
+  top: -1.25rem;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+.feature-card__circle-2 {
+  position: absolute;
+  right: -0.5rem;
+  bottom: -2rem;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+.feature-card__body {
+  position: relative;
+  z-index: 10;
+}
+
+/* Top row */
+.feature-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.feature-card__icon-wrap {
+  padding: 0.5rem;
+  border-radius: 0.625rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+.feature-card__count {
+  font-size: 1.625rem;
+  font-weight: 800;
+  color: white;
+  line-height: 1;
+}
+
+.feature-card__count-label {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.7rem;
+  margin-top: 0.2rem;
+  text-align: right;
+}
+
+/* Title + description */
+.feature-card__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.2rem;
+}
+
+.feature-card__desc {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
